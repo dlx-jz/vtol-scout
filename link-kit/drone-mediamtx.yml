@@ -1,0 +1,29 @@
+# MediaMTX on the drone's Raspberry Pi 5 (tested with v1.23.0; camera sources need the real hardware)
+rtspAddress: :8554
+rtmp: no
+hls: no
+webrtc: yes
+webrtcAddress: :8889
+srt: no
+paths:
+  # Gimbal camera over Ethernet. Replace the address with the one in your camera's manual.
+  gimbal:
+    source: rtsp://GIMBAL_CAMERA_ADDRESS/STREAM
+    rtspTransport: tcp
+    record: yes
+    recordPath: /mnt/nvme/video/%path/%Y-%m-%d_%H-%M-%S-%f_%z
+    recordFormat: fmp4
+    recordSegmentDuration: 5m
+    recordDeleteAfter: 7d
+  # Fixed nose camera on the Pi camera connector
+  nose:
+    source: rpiCamera
+    rpiCameraWidth: 1280
+    rpiCameraHeight: 720
+    rpiCameraFPS: 30
+    rpiCameraBitrate: 2000000
+    record: yes
+    recordPath: /mnt/nvme/video/%path/%Y-%m-%d_%H-%M-%S-%f_%z
+    recordFormat: fmp4
+    recordSegmentDuration: 5m
+    recordDeleteAfter: 7d

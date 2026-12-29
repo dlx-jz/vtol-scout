@@ -1,0 +1,19 @@
+# MediaMTX on the homelab. Pulls from the drone over Tailscale; watch in a browser at
+# http://HOMELAB_TAILSCALE_NAME:8889/gimbal   Reconnects by itself after a dropout.
+rtspAddress: :8554
+rtmp: no
+hls: no
+srt: no
+webrtc: yes
+webrtcAddress: :8889
+paths:
+  gimbal:
+    source: rtsp://DRONE_TAILSCALE_NAME:8554/gimbal
+    rtspTransport: tcp
+    record: yes
+    recordPath: ./recordings/%path/%Y-%m-%d_%H-%M-%S-%f_%z
+  nose:
+    source: rtsp://DRONE_TAILSCALE_NAME:8554/nose
+    rtspTransport: tcp
+    record: yes
+    recordPath: ./recordings/%path/%Y-%m-%d_%H-%M-%S-%f_%z
