@@ -1,0 +1,24 @@
+# MediaMTX on the homelab. Pulls from the drone over Tailscale and reconnects by itself.
+# Live:     http://HOMELAB_TAILSCALE_NAME:8889/front_low   (or /front)
+# Playback: http://HOMELAB_TAILSCALE_NAME:9996/list?path=front_low
+rtspAddress: :8554
+rtmp: no
+hls: no
+srt: no
+moq: no
+webrtc: yes
+webrtcAddress: :8889
+playback: yes
+playbackAddress: :9996
+paths:
+  front_low:
+    source: rtsp://DRONE_TAILSCALE_NAME:8554/front_low
+    rtspTransport: tcp
+    record: yes
+    recordPath: ./recordings/%path/%Y-%m-%d_%H-%M-%S-%f_%z
+    recordFormat: fmp4
+  # Full quality is only pulled while someone is watching, to save cellular data.
+  front:
+    source: rtsp://DRONE_TAILSCALE_NAME:8554/front
+    rtspTransport: tcp
+    sourceOnDemand: yes

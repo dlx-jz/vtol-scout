@@ -1,0 +1,6 @@
+# Rev G: four fixed lift motors + one pusher. Frame identity only, from ArduPilot's QuadPlane frame page (read 29 Dec 2026).
+# This is NOT a tune and NOT ready to fly. Outputs, directions, failsafes and gains must be set on the bench and in simulation.
+# Lift motor order seen from above (X layout): 1 front right CCW, 2 rear left CCW, 3 front left CW, 4 rear right CW.
+Q_ENABLE,1
+Q_FRAME_CLASS,1
+Q_FRAME_TYPE,1

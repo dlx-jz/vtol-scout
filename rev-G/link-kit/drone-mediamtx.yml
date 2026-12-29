@@ -1,0 +1,23 @@
+# MediaMTX on the drone's Raspberry Pi 5. Reolink RLC-520A wired to the Pi's Ethernet port.
+# Set CAMERA_USER, CAMERA_PASSWORD and CAMERA_IP on the Pi only. Never share this file with them filled in.
+rtspAddress: :8554
+rtmp: no
+hls: no
+srt: no
+moq: no
+webrtc: yes
+webrtcAddress: :8889
+paths:
+  # Full quality: recorded on board. Watch it over Wi-Fi.
+  front:
+    source: rtsp://CAMERA_USER:CAMERA_PASSWORD@CAMERA_IP:554/h264Preview_01_main
+    rtspTransport: tcp
+    record: yes
+    recordPath: /mnt/nvme/video/%path/%Y-%m-%d_%H-%M-%S-%f_%z
+    recordFormat: fmp4
+    recordSegmentDuration: 5m
+    recordDeleteAfter: 7d
+  # Low bandwidth: this is the one to send over cellular.
+  front_low:
+    source: rtsp://CAMERA_USER:CAMERA_PASSWORD@CAMERA_IP:554/h264Preview_01_sub
+    rtspTransport: tcp

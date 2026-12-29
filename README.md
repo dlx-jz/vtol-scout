@@ -1,8 +1,32 @@
-# VTOL Scout (rev D)
+# VTOL Scout
 
-A long-endurance drone that takes off vertically and then flies on a wing: 2.4 m span, about 8 kg, five motors, a 3D-printed shell over carbon tubes and a Raspberry Pi 5 for video and detection.
+A long-endurance drone that takes off vertically and then flies on a wing. The shell is 3D-printed over carbon tubes, with solar cells in the wing, a security camera in the nose, a Raspberry Pi 5 on board and a video link to a home server.
 
-> **Concept only, not flight-ready.** The CAD fit is checked. Strength, motors, electronics and flight are untested. Flight times and speeds are estimates. Check your local drone rules before flying anything.
+> **Concept only, not flight-ready.** The CAD fit is checked. Strength, motors, cooling, electronics and flight are untested. Weights, flight times and speeds are estimates. Check your local drone rules before flying anything.
+
+## Rev G (current)
+
+![Rev G](rev-G/docs/persp.png)
+![Recessed camera](rev-G/docs/cam.png)
+
+| | Estimate |
+|---|---|
+| Layout | Twin boom, four lift motors plus a rear pusher |
+| Span | 3.26 m (3.42 m over the winglets) |
+| Take-off weight | 15.0 kg |
+| Battery | 1296 Wh |
+| Flight time, no sun | 81 to 119 minutes, 100 expected |
+| Cruise / stall speed | 18 / 14.4 m/s |
+| Camera | Reolink RLC-520A, recessed in the nose |
+
+- [`rev-G/docs/brief.md`](rev-G/docs/brief.md): design notes, tight spots and next steps
+- `rev-G/models/`: print files for the FlashForge Adventurer 5M, full STL and STEP. Read `PRINT-ME-FIRST.txt` in the zip.
+- `rev-G/cad/`: the Python (CadQuery) scripts that generate the airframe
+- `rev-G/link-kit/`: video link and basic ArduPilot frame settings (video tested with a simulated camera only)
+
+## Rev D (older, smaller)
+
+2.4 m span, about 8 kg, five motors. Its files are in `docs/`, `models/`, `cad/` and `link-kit/` at the top level.
 
 ![Hover](docs/view-hover.png)
 ![Cruise](docs/view-cruise.png)
@@ -15,13 +39,10 @@ A long-endurance drone that takes off vertically and then flies on a wing: 2.4 m
 | Flight time | 77 to 110 minutes |
 | Cruise / stall speed | 17 / 13.7 m/s |
 
-## What's here
 - `docs/brief.md`: full design notes, parts, power plan and sources
 - `models/`: STL and STEP files, plus printable parts (one set sized for the FlashForge Adventurer 5M)
 - `cad/`: the Python (CadQuery) scripts that generate the airframe
 - `link-kit/`: MediaMTX settings that send drone video to a home server (tested with simulated cameras only)
-
-Rev F, with a bigger hull for more battery and cooling, is in progress.
 
 If you build on this or spot a mistake, open an issue. A star helps others find it.
 
