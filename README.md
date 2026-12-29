@@ -24,3 +24,7 @@ A long-endurance drone that takes off vertically and then flies on a wing: 2.4 m
 Rev F, with a bigger hull for more battery and cooling, is in progress.
 
 If you build on this or spot a mistake, open an issue. A star helps others find it.
+
+## Licence
+
+[MIT](LICENSE)
