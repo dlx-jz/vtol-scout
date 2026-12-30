@@ -1,0 +1,15 @@
+name: Print or test report
+description: Tell us what you printed or measured, and what happened
+labels: ["help wanted"]
+body:
+  - type: input
+    id: part
+    attributes: {label: "Part or area", placeholder: "File name, or what you measured"}
+    validations: {required: true}
+  - type: input
+    id: setup
+    attributes: {label: "Printer and material", placeholder: "For example: Adventurer 5M, PETG, 0.2 mm"}
+  - type: textarea
+    id: result
+    attributes: {label: "What happened", description: "Measurements in mm and photos help most."}
+    validations: {required: true}

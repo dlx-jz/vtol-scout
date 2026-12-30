@@ -1,5 +1,7 @@
 # VTOL Scout
 
+[![Release](https://img.shields.io/github/v/release/dlx-jz/vtol-scout?include_prereleases)](https://github.com/dlx-jz/vtol-scout/releases) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue)](LICENSE) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
+
 A long-endurance drone that takes off vertically and then flies on a wing. The shell is 3D-printed over carbon tubes, with solar cells in the wing, a security camera in the nose, a Raspberry Pi 5 on board and a video link to a home server.
 
 > **Concept only, not flight-ready.** The CAD fit is checked. Strength, motors, cooling, electronics and flight are untested. Weights, flight times and speeds are estimates. Check your local drone rules before flying anything.
@@ -44,7 +46,16 @@ A long-endurance drone that takes off vertically and then flies on a wing. The s
 - `cad/`: the Python (CadQuery) scripts that generate the airframe
 - `link-kit/`: MediaMTX settings that send drone video to a home server (tested with simulated cameras only)
 
-If you build on this or spot a mistake, open an issue. A star helps others find it.
+## Help wanted
+
+This is an early design and pull requests are welcome. Most useful right now:
+
+- Checks of the weight, lift and endurance estimates
+- Spar and boom strength review
+- ArduPilot QuadPlane settings and simulation results
+- Print reports for any part
+
+Start with the [open issues](https://github.com/dlx-jz/vtol-scout/issues) or read [CONTRIBUTING.md](CONTRIBUTING.md). A star helps others find the project.
 
 ## Licence
 
