@@ -1,3 +1,4 @@
+successfully downloaded text file (SHA: f3cf8cc4a8fd30ceb6044f75745c9260434379dc)
 # VTOL Scout
 
 [![Release](https://img.shields.io/github/v/release/dlx-jz/vtol-scout?include_prereleases)](https://github.com/dlx-jz/vtol-scout/releases) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue)](LICENSE) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
@@ -56,6 +57,10 @@ This is an early design and pull requests are welcome. Most useful right now:
 - Print reports for any part
 
 Start with the [open issues](https://github.com/dlx-jz/vtol-scout/issues) or read [CONTRIBUTING.md](CONTRIBUTING.md). A star helps others find the project.
+
+## Support
+
+MIT licensed and free to use — no paywalls or sponsor-only parts. If this project helps you, [sponsor dlx-jz](https://github.com/sponsors/dlx-jz) to help cover filament, test hardware and maintenance time (when the Sponsor button is active). A star or a build report helps too.
 
 ## Licence
 
