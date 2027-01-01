@@ -7,10 +7,23 @@ A long-endurance drone that takes off vertically and then flies on a wing. The s
 
 > **Concept only, not flight-ready.** The CAD fit is checked. Strength, motors, cooling, electronics and flight are untested. Weights, flight times and speeds are estimates. Check your local drone rules before flying anything.
 
+[![VTOL Scout rev G turning through 360 degrees](rev-G/docs/media/spin-360.gif)](rev-G/docs/media/spin-360.mp4)
+
+<sub>Rev G, full 360° turn. Computer render. [Watch in HD](rev-G/docs/media/spin-360.mp4)</sub>
+
 ## Rev G (current)
 
-![Rev G](rev-G/docs/persp.png)
-![Recessed camera](rev-G/docs/cam.png)
+| Four lift motors and a rear pusher | Solar cells across the wing |
+|---|---|
+| ![Four lift motors and a rear pusher](rev-G/docs/media/front.png) | ![Solar cells across the wing](rev-G/docs/media/top.png) |
+
+| Recessed nose camera | Twin boom tail |
+|---|---|
+| ![Recessed nose camera](rev-G/docs/media/nose.png) | ![Twin boom tail](rev-G/docs/media/rear.png) |
+
+| What goes where | Camera close up | From below |
+|---|---|---|
+| ![What goes where](rev-G/docs/bays.png) | ![Camera close up](rev-G/docs/cam.png) | ![From below](rev-G/docs/under.png) |
 
 | | Estimate |
 |---|---|
@@ -31,8 +44,9 @@ A long-endurance drone that takes off vertically and then flies on a wing. The s
 
 2.4 m span, about 8 kg, five motors. Its files are in `docs/`, `models/`, `cad/` and `link-kit/` at the top level.
 
-![Hover](docs/view-hover.png)
-![Cruise](docs/view-cruise.png)
+| Hover | Cruise | What goes where |
+|---|---|---|
+| ![Hover](docs/view-hover.png) | ![Cruise](docs/view-cruise.png) | ![What goes where](docs/view-bays.png) |
 
 | | Estimate |
 |---|---|
