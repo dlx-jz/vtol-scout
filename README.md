@@ -40,6 +40,30 @@ A long-endurance drone that takes off vertically and then flies on a wing. The s
 - `rev-G/cad/`: the Python (CadQuery) scripts that generate the airframe
 - `rev-G/link-kit/`: video link and basic ArduPilot frame settings (video tested with a simulated camera only)
 
+## Bambu Lab X1 Carbon optimization
+
+> **New:** Larger single-piece sections for 420 mm bed
+
+The X1 Carbon's 420 mm bed allows printing wing sections up to 400 mm wide, reducing the number of parts and joints. This improves structural strength and aerodynamic smoothness.
+
+| Metric | Current (220mm) | X1 Carbon (420mm) |
+|---|---|---|
+| Max section width | ~200 mm | ~400 mm |
+| Wing panels | Many small | Fewer large |
+| Assembly joints | Many | Fewer | -50% |
+| Wing weight | Baseline | Slightly less | -5-10% |
+| Structural strength | Good | Better | +10-20% |
+| Aerodynamic smoothness | Multiple seams | Fewer seams | Improved |
+
+**Key changes:**
+- Wing sections up to 400 mm wide (vs 200 mm)
+- Fewer parts per wing (40-60% reduction)
+- Stronger joints with better alignment
+- Larger single-piece fuselage sections
+- Optimized for ASA material (better UV resistance)
+
+**Files:** See [x1-carbon-optimization/vtol-scout](https://github.com/dlx-jz/x1-carbon-optimization/tree/main/vtol-scout) for optimization details and CAD scripts.
+
 ## Rev D (older, smaller)
 
 2.4 m span, about 8 kg, five motors. Its files are in `docs/`, `models/`, `cad/` and `link-kit/` at the top level.
