@@ -1,4 +1,3 @@
-successfully downloaded text file (SHA: f3cf8cc4a8fd30ceb6044f75745c9260434379dc)
 # VTOL Scout
 
 [![Release](https://img.shields.io/github/v/release/dlx-jz/vtol-scout?include_prereleases)](https://github.com/dlx-jz/vtol-scout/releases) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue)](LICENSE) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
@@ -40,29 +39,9 @@ A long-endurance drone that takes off vertically and then flies on a wing. The s
 - `rev-G/cad/`: the Python (CadQuery) scripts that generate the airframe
 - `rev-G/link-kit/`: video link and basic ArduPilot frame settings (video tested with a simulated camera only)
 
-## Bambu Lab X1 Carbon optimization
+## Bambu Lab X2D version
 
-> **New:** Larger single-piece sections for 420 mm bed
-
-The X1 Carbon's 420 mm bed allows printing wing sections up to 400 mm wide, reducing the number of parts and joints. This improves structural strength and aerodynamic smoothness.
-
-| Metric | Current (220mm) | X1 Carbon (420mm) |
-|---|---|---|
-| Max section width | ~200 mm | ~400 mm |
-| Wing panels | Many small | Fewer large |
-| Assembly joints | Many | Fewer | -50% |
-| Wing weight | Baseline | Slightly less | -5-10% |
-| Structural strength | Good | Better | +10-20% |
-| Aerodynamic smoothness | Multiple seams | Fewer seams | Improved |
-
-**Key changes:**
-- Wing sections up to 400 mm wide (vs 200 mm)
-- Fewer parts per wing (40-60% reduction)
-- Stronger joints with better alignment
-- Larger single-piece fuselage sections
-- Optimized for ASA material (better UV resistance)
-
-**Files:** See [x1-carbon-optimization/vtol-scout](https://github.com/dlx-jz/x1-carbon-optimization/tree/main/vtol-scout) for optimization details and CAD scripts.
+On a 256 x 256 x 260 mm printer the wing panels, winglets, upper fins and roof hatch print whole instead of as glued halves: 53 files instead of 73. Download `rev-G/models/vtol-scout-rev-G-parts-x2d.zip` and read the [X2D guide](docs/X2D-GUIDE.md). Checked on the computer, not printed yet.
 
 ## Rev D (older, smaller)
 
