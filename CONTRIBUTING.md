@@ -32,3 +32,5 @@ Small, single-purpose pull requests are easiest to accept.
 - Say clearly what is measured, estimated or untested.
 - Don't add files whose licence doesn't allow it, such as makers' own CAD models.
 - Contributions are shared under this repo's MIT licence.
+
+Please follow the [Code of Conduct](CODE_OF_CONDUCT.md).
